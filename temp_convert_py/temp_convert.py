@@ -1,0 +1,7 @@
+print("Hello! We are going to convert your temperature from Fahrenheit to Celsius.")
+print("Please enter your temperature below:\n")
+f_temp = float(input("Temperature: "))
+print(f"\nYour temperature was {f_temp}. We will now convert this to Celsius.\n")
+c_temp = ((f_temp - 32) * (5/9))
+print(f"Your final temperature is {c_temp}\n")
+print("Thank you! Goodbye!")
